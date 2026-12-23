@@ -1,0 +1,242 @@
+[
+  {
+    "file": "products/83.webp",
+    "size": "1200x1200",
+    "width": 1200,
+    "height": 1200,
+    "bytes": 59984,
+    "sha256": "57f9b29e3f10ee41f85092f3814845e9f8a7f984e7f1e3974cd79d9a380bebd9"
+  },
+  {
+    "file": "products/84.webp",
+    "size": "1200x1200",
+    "width": 1200,
+    "height": 1200,
+    "bytes": 59982,
+    "sha256": "d74c63518ed1c65b458aa6a990bccdf08ad7467b49cda5c6a5933ee8aaf48b36"
+  },
+  {
+    "file": "products/85.webp",
+    "size": "1200x1200",
+    "width": 1200,
+    "height": 1200,
+    "bytes": 58858,
+    "sha256": "070e561ba04dccb6c1e8c5154ce09cf9bd62deb8e769ec268c923b90765a322b"
+  },
+  {
+    "file": "products/86.webp",
+    "size": "1200x1200",
+    "width": 1200,
+    "height": 1200,
+    "bytes": 58676,
+    "sha256": "0af0c69558d135cb61c0d1326f559a6d6f18ee2ef87671dec1c07ed68358b45f"
+  },
+  {
+    "file": "products/87.webp",
+    "size": "1200x1200",
+    "width": 1200,
+    "height": 1200,
+    "bytes": 59178,
+    "sha256": "167c9924845e4ff18d7069afca8c186b12633ba7edc5edd254e9dfde7e13b181"
+  },
+  {
+    "file": "products/88.webp",
+    "size": "1200x1200",
+    "width": 1200,
+    "height": 1200,
+    "bytes": 58838,
+    "sha256": "7300bdb9e5380fe428ba545b7e7233960fd832951c7b315094103f676205d0cf"
+  },
+  {
+    "file": "products/89.webp",
+    "size": "1200x1200",
+    "width": 1200,
+    "height": 1200,
+    "bytes": 59518,
+    "sha256": "ec93f6f9cea08843ba4c7952d858026990fece68ef8ad867e2c47fc66e85e671"
+  },
+  {
+    "file": "products/90.webp",
+    "size": "1200x1200",
+    "width": 1200,
+    "height": 1200,
+    "bytes": 58664,
+    "sha256": "d49863405d000295e59480a1f5f93c9e9e08493761670890b67fd12f0a29e7c2"
+  },
+  {
+    "file": "products/91.webp",
+    "size": "1200x1200",
+    "width": 1200,
+    "height": 1200,
+    "bytes": 59514,
+    "sha256": "1aa92d91332f046333fd2fffa471e4fe689b3c873e7cbfcb17e3a9a2a45501e5"
+  },
+  {
+    "file": "products/92.webp",
+    "size": "1200x1200",
+    "width": 1200,
+    "height": 1200,
+    "bytes": 58994,
+    "sha256": "f4be389c29faf7f7419e1d696996cc06d5d4c97ecca67764fdf60238c8738667"
+  },
+  {
+    "file": "products/93.webp",
+    "size": "1200x1200",
+    "width": 1200,
+    "height": 1200,
+    "bytes": 59914,
+    "sha256": "8361afa1fc6c6e7cbe84afe2c61b5ab8b76699fe6e51e307505f4364b2644d0d"
+  },
+  {
+    "file": "products/94.webp",
+    "size": "1200x1200",
+    "width": 1200,
+    "height": 1200,
+    "bytes": 58992,
+    "sha256": "9b89b4ba86fc7b23d226450ee57423c27662324de6771fafa7a1ddcb79942e83"
+  },
+  {
+    "file": "products/95.webp",
+    "size": "1200x1200",
+    "width": 1200,
+    "height": 1200,
+    "bytes": 59508,
+    "sha256": "a0edb78c09d10e363b0bffb2270e1d1fa51f58839e02e9cd871e6a181a3925e4"
+  },
+  {
+    "file": "products/96.webp",
+    "size": "1200x1200",
+    "width": 1200,
+    "height": 1200,
+    "bytes": 59828,
+    "sha256": "ce5eafe5275746d28af8b25cdb1d53d927cf04d33f6057696bb0dc368ac99f16"
+  },
+  {
+    "file": "products/97.webp",
+    "size": "1200x1200",
+    "width": 1200,
+    "height": 1200,
+    "bytes": 59488,
+    "sha256": "918c283e1700d901321e287b7948cfedc96c37b14be427cdb1d242421647ba5b"
+  },
+  {
+    "file": "categories/25.webp",
+    "size": "1200x1200",
+    "width": 1200,
+    "height": 1200,
+    "bytes": 148840,
+    "sha256": "40a94954081f3f5b43c2f17491489c682be5e13dfe70741fbea5d59721597717"
+  },
+  {
+    "file": "categories/25-tall.webp",
+    "size": "800x1200",
+    "width": 800,
+    "height": 1200,
+    "bytes": 145842,
+    "sha256": "8fc0f1a01e31c25fe154050ec205c19ae449ef07715fdbf2ae8631438904b1c6"
+  },
+  {
+    "file": "categories/26.webp",
+    "size": "1200x1200",
+    "width": 1200,
+    "height": 1200,
+    "bytes": 146386,
+    "sha256": "8af19b37d4e46d9be1eaaeec214c7164595f2a7455f8cd12ae8b492f5b3c89d8"
+  },
+  {
+    "file": "categories/26-tall.webp",
+    "size": "800x1200",
+    "width": 800,
+    "height": 1200,
+    "bytes": 144188,
+    "sha256": "5324babccb71aa9f3758887fd9c508747f8a43d8997fb6de1f2f6a1e3dfe1554"
+  },
+  {
+    "file": "categories/27.webp",
+    "size": "1200x1200",
+    "width": 1200,
+    "height": 1200,
+    "bytes": 147866,
+    "sha256": "c115135d79918548a31e5865d80dbdf04306d464027a81a2c434f97f67a1a4a1"
+  },
+  {
+    "file": "categories/27-tall.webp",
+    "size": "800x1200",
+    "width": 800,
+    "height": 1200,
+    "bytes": 142920,
+    "sha256": "de49894f54714456c47fe994a12ebcb08b7d7260c6af1742b09d1ecf37a62981"
+  },
+  {
+    "file": "banner/desk.webp",
+    "size": "3200x1200",
+    "width": 3200,
+    "height": 1200,
+    "bytes": 583708,
+    "sha256": "df203699d0c46cdeaf8dd46b9e5a320befb42f76c04fd58e246de8e6aa1f7256"
+  },
+  {
+    "file": "banner/phone.webp",
+    "size": "1080x1350",
+    "width": 1080,
+    "height": 1350,
+    "bytes": 293666,
+    "sha256": "20dcdff835fd5797fd2e835ef27c88e96070c91cb80eedca4f0df150e9fef869"
+  },
+  {
+    "file": "logo/logo-white.png",
+    "size": "1200x802",
+    "width": 1200,
+    "height": 802,
+    "bytes": 58965,
+    "sha256": "67ea6ce90526530e7ea5890e17e067426f05c44cbfe98602d23dee7e11458f11"
+  },
+  {
+    "file": "logo/logo-white.webp",
+    "size": "1200x802",
+    "width": 1200,
+    "height": 802,
+    "bytes": 33046,
+    "sha256": "6dac48fa837057887e49a24c30c12a9118b22f9b3fbe254eac691e7e2dd54a4e"
+  },
+  {
+    "file": "logo/logo-black-512.png",
+    "size": "512x512",
+    "width": 512,
+    "height": 512,
+    "bytes": 28016,
+    "sha256": "89bed23a9a8d299609531258d36c6bf5b1f33ad907533d74d9c0897c7c30fff2"
+  },
+  {
+    "file": "logo/profile-512.png",
+    "size": "512x512",
+    "width": 512,
+    "height": 512,
+    "bytes": 17833,
+    "sha256": "643cf93e49027b8404c8fefdc0190e16aa4cf33131ced3a9961fe363e5599449"
+  },
+  {
+    "file": "logo/favicon-512.png",
+    "size": "512x512",
+    "width": 512,
+    "height": 512,
+    "bytes": 17342,
+    "sha256": "73f5fe0327bb084c56d18077f14a942d5aa7c04d01538f8be8f0f642f062998b"
+  },
+  {
+    "file": "share/share.jpg",
+    "size": "1200x630",
+    "width": 1200,
+    "height": 630,
+    "bytes": 272372,
+    "sha256": "d5450bf33fd93a5cea833fbc301623494cac2af9a804d52789c939edff8001f2"
+  },
+  {
+    "file": "contact.jpg",
+    "size": "1200x816",
+    "width": 1200,
+    "height": 816,
+    "bytes": 713239,
+    "sha256": "389b3fe2f90391de12617bafefdf243930f1949271be392e361e2ae415f950a7"
+  }
+]
